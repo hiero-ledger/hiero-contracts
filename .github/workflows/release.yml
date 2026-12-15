@@ -196,7 +196,7 @@ jobs:
       - name: Parse Version
         if: ${{ steps.set-outputs.outputs.need-release == 'true' }}
         id: version_parser
-        uses: step-security/semver-utils@5bb182a08240146b23b61cc002cb74004377da4b # v5.0.0
+        uses: step-security/semver-utils@cf68d6d736ec134bea9ca5f823122c9ce92b864e # v5.1.2
         with:
           lenient: false
           version: ${{ steps.set-outputs.outputs.version }}
