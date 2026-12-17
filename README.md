@@ -1,3 +1,7 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/hiero-ledger/hiero-contracts/badge)](https://scorecard.dev/viewer/?uri=github.com/hiero-ledger/hiero-contracts)
+[![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/10697/badge)](https://bestpractices.coreinfrastructure.org/projects/10697)
+[![License](https://img.shields.io/github/license/hiero-ledger/heka-identity-platform)](https://github.com/hiero-ledger/heka-identity-platform/blob/main/LICENSE)
+
 :warning: :bangbang: ***All examples and contracts in this repository are exploration code and have NOT been audited. Use them at your own risk!*** :bangbang: :warning:
 
 # Hiero Smart Contracts
